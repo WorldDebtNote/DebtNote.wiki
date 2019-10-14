@@ -1,4 +1,4 @@
-# DebtNote Whitepaper
+# Introducing DebtNote
 
 DebtNote is a crypto-record (not asset) that will one day completely eliminate global debt and poverty, and provide a better future for every single person living on planet earth.
 
