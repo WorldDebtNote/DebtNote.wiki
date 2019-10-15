@@ -83,11 +83,7 @@ DebtNotes cannot technically be bought or sold, only earned or traded. The only 
 
 # Why Receive DebtNote?
 
-Since only 1 million DebtNotes were ever mined, the only way to get DebtNotes is by receiving them as a form of debt repayment.
-
-When you receive DebtNotes from someone in lieu of a debt, you are receiving a gift vastly more valueable than any fiat currency.
-
-When you do this, you are effectively DESTROYING a portion of the current global debt, and deflating the total global fiat money supply, with every DebtNote that you accept in lieu of fiat debt repayment.
+When you receive DebtNotes from someone in lieu of a debt, you are effectively DESTROYING a portion of the current global debt, and deflating the total global fiat money supply, with every DebtNote that you accept in lieu of fiat debt repayment.
 
 This is because by accepting DebtNotes instead of a fiat currency, there is now less total supply of that fiat currency (deflation), and there is also now less fiat debt than before, reducing the global total debt. 
 
@@ -95,9 +91,9 @@ This causes a deflationary effect on the current supply of any fiat currency, by
 
 For example, accepting 500 DebtNotes instead of 500 US Dollars, lowers the total supply of US dollars, lowers the total US dollar debt count, and increases the scarcity of the US Dollars you already hold through deflation and debt elimination.
 
-By holding and staking DebtNotes, you qualify for staking rewards that inflate the total # of DebtNotes in circulation at a steady, controlled rate.
+By holding and staking DebtNotes, you qualify for staking rewards that inflate the total # of DebtNotes in circulation at a steady, controlled, and proportionately fair rate.
 
-Since DebtNotes are provably more scarce than fiat, and have controlled inflation through staking rewards, and fiat currency is always devalued over time through inflation, there is a natural incentive to accept and hold DebtNotes instead of fiat currency.
+Since DebtNotes are provably more scarce than fiat and have controlled inflation through staking rewards, as comnpared to  fiat currency which is always devalued over time through inflation, there will always be a natural incentive to accept or hold DebtNotes instead of fiat currency.
 
 Since accepting DebtNotes means you are deflating fiat currency and eliminating debt, it can be said that debt collectors have more incentive to accept DebtNote as a form of repayment than fiat currency. Accordingly, the more fiat currency you own in ratio to fiat debt owed to you, the higher your incentive to accept DebtNotes as a form of debt re-payment. 
 
@@ -112,7 +108,7 @@ By paying your debts with DebtNote, you are acknowledging the existence of the d
 
 By choosing to spend your DebtNotes instead of holding on to them, you are participating in the global elimination of debt.  You are helping to deflate your fiat currency, as well as give more value into the world than you are taking out of it.  Most of all, you are helping the receiver of DebtNotes to realize their debt impact on the world and reduce it by giving them and their debtors a way out of debt. 
 
-When you transfer DebtNotes to someone else in lieu of fiat debt, you effectively 'buy back your debt' and the fiat currency is destroyed through deflation and debt elimination. In reality, you are actually over-paying your debt, by removing it from the fiat currency system and replacing it with someone much more scarce. 
+When you transfer DebtNotes to someone else in lieu of fiat debt, you effectively 'buy back your debt' and the fiat currency is destroyed through deflation and debt elimination. In reality, you are actually over-paying your debt, by removing it from the fiat currency system and replacing it with something much more scarce. 
 
 Giving DebtNotes as repayment of fiat debt is a great way to improve the world around you, increase global and personal debt awareness, help destroy the fiat currency slavery of the world, and help eliminate global debt completely one day.
 
