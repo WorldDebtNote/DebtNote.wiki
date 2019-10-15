@@ -7,13 +7,13 @@ DebtNote is a crypto-record (not asset) that will one day completely eliminate g
 
 Through the use of several built-in blockchain mechanisms, DebtNote has a clear path to achieving 5 main goals:
 
-Goal # 1. DebtNote provides a way out of debt and poverty by rewarding the "little guy" with an easily-mined asset that reduces fiat debt and steadily increases in value over time.
+Goal # 1. DebtNote provides a way out of debt and poverty by rewarding the "little guy" with an easily-mined asset that reduces fiat debt and steadily inflates over time.
  
 Goal # 2. DebtNote provides debtors a way to repay fiat debts and records the re-payments in a decentralized blockchain, a new form of "credit check" database, proving debt repayments and debtor credit worthiness.
 
-Goal # 3. DebtNote replaces un-recovered fiat debt that is owed to you, with an asset that is guaranteed to appreciate in value 10 times faster than fiat currency - making it more valuable to receive as repayment than fiat currency.
+Goal # 3. DebtNote replaces un-recovered fiat debt that is owed to you, with an asset that is provably scarce and has  steady controlled inflation - unlike any fiat currency.
 
-Goal # 4. DebtNote destroys usory (interest rates) by making lending 'zero-risk', and replaces global lending and credit approval systems that are centralized and bank-owned, with free unlimited and decentralized "credit" that anyone and everyone can get.
+Goal # 4. DebtNote destroys usory (interest rates) by making lending 'zero-risk', and replaces global lending and credit approval systems that are centralized and bank-owned, with free unlimited and decentralized "credit" that anyone can get.
 
 Goal # 5. DebtNote eliminates the bank-owned global fiat debt and credit system by replacing it with a decentralized credit issuing and debt repayment tracking system, owned and operated by the people.
 
@@ -59,15 +59,13 @@ You cannot sell them on an exchange for cash.
 
 You cannot 'withdraw' them into some other currency.
 
-You cannot 'own' DebtNotes.
-
 DebtNotes are not meant to be bought or sold by anyone, only traded.
 
 DebtNotes are not meant to replace any one currency or form of payment.
 
 DebtNotes are not meant to be used like money, but rather, INSTEAD of money.
 
-DebtNote is not crypto-currency, although it is built with a Scrypt based blockchain architecture.
+DebtNote is not crypto-currency, although it is built with a similar blockchain architecture.
 
 
 # What is DebtNote:
@@ -76,15 +74,11 @@ Technically, a DebtNote is a record (note) of a transfer of debt.
 
 More specifically, a DebtNote is a record proving that a debt has been paid.  
 
-This is because a DebtNote can only be created through mining or staking blocks, which are actually signed, verified, and decentralized records (a block of transactions), of fiat debt that has been paid. 
+This is because a DebtNote can only be created through mining or forging blocks, which are actually signed, verified, and decentralized records (a block of transactions), of fiat debt that has been paid. 
 
 By giving someone DebtNotes INSTEAD of fiat currency, you are creating a record of a fiat debt repayment, in the DebtNote decentralized blockchain. Each block that is created on the DebtNote blockchain contains hundred or thousands of fiat debt repayments.
 
-DebtNotes cannot technically be bought or sold, only earned or traded.
-
-The only way to earn DebtNotes is by accepting them as a form of payment for a debt.
-
-Once you have DebtNotes, the only way to 'spend' them is by paying a debt with them.
+DebtNotes cannot technically be bought or sold, only earned or traded. The only way to earn DebtNotes is by accepting them as a form of payment for a debt. Once you have DebtNotes, the only way to 'spend' them is by paying a debt with them.
 
 
 # Why Receive DebtNote?
@@ -101,30 +95,26 @@ This causes a deflationary effect on the current supply of any fiat currency, by
 
 For example, accepting 500 DebtNotes instead of 500 US Dollars, lowers the total supply of US dollars, lowers the total US dollar debt count, and increases the value of the US Dollars you already hold through deflation and debt elimination.
 
-Since DebtNotes are more scarce than fiat, and designed to increase in value over time through staking rewards, and fiat currency is always devalued over time through inflation, it can be said DebtNotes are much more valuable than any fiat currency.
+By holding and staking DebtNotes, you qualify for staking rewards that inflate the total # of DebtNotes in circulation at a steady, controlled rate.
 
-Because DebtNotes themselves are more valuable than fiat currency, and because accepting DebtNotes increases the value of existing fiat currency through deflation and debt elimination, it can be said that debt collectors have more incentive to accept DebtNote as a form of repayment than fiat currency. This is why the more fiat currency you own, and the more global debt you own, the higher your incentive to accept DebtNotes as a form of debt re-payment. 
+Since DebtNotes are provably more scarce than fiat, and have controlled inflation through staking rewards, and fiat currency is always devalued over time through inflation, there is a natural incentive to accept and hold DebtNotes instead of fiat currency.
 
-Not only will you recover more debt repayments than possible before, the value of your existing fiat dollars/debt will increase as a result.
+Since accepting DebtNotes means you are deflating fiat currency and eliminating debt, it can be said that debt collectors have more incentive to accept DebtNote as a form of repayment than fiat currency. Accordingly, the more fiat currency you own in ratio to fiat debt owed to you, the higher your incentive to accept DebtNotes as a form of debt re-payment. 
 
-Those who currently have many debts owed to them,  will benefit from accepting a large amount of DebtNotes even more when they begin staking their DebtNotes and earning staking rewards.  
-
-DebtNotes will always increase in value over time, due to the built-in staking rewards that are earned with every block and distributed to anyone staking DebtNote.
-
-This means the people with the most incentive to actually collect DebtNotes and hold onto them, are current fiat debt owners.  The more fiat debt owed to you, the bigger your incentive to accept DebtNotes.
+This means the people with the most incentive to actually collect DebtNotes and hold onto them, are current fiat debt owners.  The more fiat debt owed to you, the bigger your incentive to accept DebtNotes.  Not only will you recover more debt repayments than ever possible with fiat debt, by doing so, you help participate in global deflation that is good for all fiat currency owners.
 
 
 # Why Give DebtNote?
 
-When you transfer DebtNotes to someone else in lieu of fiat debt, you effectively 'buy back your debt' and the fiat currency is destroyed through deflation and debt elimination. 
+Giving DebtNotes is ackknowledgement of, and renumeration for, a debt outstanding. 
 
-When you give DebtNotes to someone in trade for a debt, you are giving them a gift vastly more valuable then the fiat currency equivalent. This is what is referred to as DebtNote's intrinsic value.
+By paying your debts with DebtNote, you are acknowleding the value of the debt and making it publicly proven that the debt provided you value, and that it has been re-paid. By re-paying your debts with fiat currency, you are effectively 'balancing your ledger' of life, however paying your debts with DebtNote creates a 'surplus' of value in the world. 
 
-By paying fiat debts with DebtNote you are in fact sharing something with a vastly limited and scarce supply, compared to fiat currency. You could just as easily have paid your debt with fiat currency, and held onto your DebtNotes, earning much more value over time. Instead you chose to share this gift to the world, with someone in your life. By extending this gift to them you are actually over-paying your debt vastly. The value you are extending to them goes beyond the original debt owed, simply from the built-in value of DebtNote itself.
+When you transfer DebtNotes to someone else in lieu of fiat debt, you effectively 'buy back your debt' and the fiat currency is destroyed through deflation and debt elimination. When you give DebtNotes to someone in trade for a debt, you are giving them a gift vastly more valuable then the fiat currency equivalent. This is what is referred to as DebtNote's intrinsic value. 
 
-Giving DebtNote is renumeration for a debt outstanding. By paying your debts with DebtNote, you are acknowleding the value of the debt and making it publicly proven that the debt provided you value, and that it has been re-paid. By re-paying your debts with fiat currency, you are effectively 'balancing your ledger' of life, however paying your debts with DebtNote creates a 'surplus' of value in the world. 
+By paying fiat debts with DebtNote you are actually over-paying your debt. This is because DebtNotes have intrinsic value, and fiat currencies are nothing more than a paper record of public debt. In reality you are paying a debt to a person, however you are also helping eliminate global debt by removing it from the fiat currency system. 
 
-As already discussed, by paying fiat debt with DebtNotes, you are helping to eliminate global debt and deflate the fiat currency supply. The earth is financially un-balanced, and without paying your debts, real or imaginary, you are walking through life un-balanced as well. DebtNote provides a legitimate way to accept and pay fiat debts, and that helps end the vicious cycle of fiat currency debt.
+The earth is financially un-balanced, and without paying your debts, real or imaginary, you are walking through life un-balanced as well. DebtNote provides a legitimate way to accept and pay fiat debts, and that helps end the vicious cycle of fiat currency debt.
 
 By choosing to spend your DebtNotes instead of holding on to them, you are participating in the global elimination of debt.  You are helping to deflate your fiat currency, as well as giving more value into the world than you are taking out of it.  Most of all, you are helping the receiver to realize their debt impact on the world and giving them a way out of debt of their own. 
 
@@ -133,9 +123,7 @@ Giving DebtNotes to someone, as a gift, or as repayment of fiat debt, is a great
 
 # DebtNote = Deflation
 
-DebtNote will one day completely deflate all fiat currencies and destroy all global debt. 
-
-This will balance out the world's inflated currencies by destroying the total global debt and determining the true value of each fiat currency once debt is completely taken out of the equation. 
+DebtNote will one day completely deflate all fiat currencies and record all global debt. Once all global debt has been entered into the DebtNote blockchain, this will balance out the world's inflated currencies through deflation and determining the true value of each fiat currency once debt is completely taken out of the equation. 
 
 Before that day comes, there will be what is know as a 'tipping' point, or point of 'mass saturation' where enough people have used DebtNote enough times, that the global economy is now fully invested in DebtNote, and indeed it will then be too expensive to pay debts with fiat or loan out fiat money.
 
@@ -158,14 +146,14 @@ When you pay your fiat debt with DebtNotes, you are buying your way out of debt.
 
 When you accept DebtNotes in lieu of fiat debt, you are buying your way out of future debt.
 
-When you hold on to DebtNotes, they go up in value through staking rewards.
+When you hold on to DebtNotes, you gain staking/forging rewards through steady, controlled inflation.
 
-All participants in the current fiat debt system will benefit by using DebtNote, and be incentivized to play their same role in the DebtNote system.
+All participants in the current fiat debt system will benefit by using DebtNote, and be incentivized to play their role in the DebtNote system.
 
 
 # How To Enter (Get) DebtNotes
 
-Since DebtNote technically cannot be bought or sold, and was only mined for a very short time, not all participants have the same 'entry point' into the DebtNote eco-system.
+Since DebtNote technically cannot be bought or sold, and was only mined by early developers for a very short time, not all participants have the same 'entry point' into the DebtNote system.
 
 Early adopters may have been the first to mine a DebtNote, thereby creating it directly from the expense of computing power, and thereby natural resources, however that mining period ended quickly and only 1 million total were ever mined.
 
@@ -199,19 +187,19 @@ Most of all, in return for holding and staking DebtNote, you are earning an eter
 
 Eventually, everyone on earth will at some point enter the DebtNote economy. However, the method of entry and the timing involved will be different for everyone.
 
-The largest and richest of the global banking elite and their government puppets and corporations will probably be the last to ever enter DebtNote because it's actually a form of 'anti-currency'.  DebtNote does transfers away their power and control and ownership, which is what they fear most. As such, global banks will hold out and resist it's usage until doesn't possibly make financial sense any longer.
+The largest and richest of the global banking elite and their government puppets and corporations will probably be the last to ever enter DebtNote because it's actually a form of 'anti-currency'.  The use of DebtNote transfers away their power and control and ownership, which is what they fear most. As such, global banks will hold out and resist accepting DebtNotes until it makes more financial sense to do so.
 
-At some point however, all the world except the banks and governments will have decided to stop using fiat debt and only use DebtNotes to issue and track debt/credit.  By this time the world banks and governments will realize they are the only ones left 'holding the bag' and that they have effectively lost the global game of fiat debt 'hot potato' that they originally started.
+At some point however, most of the world except banks and governments will have decided to stop using fiat debt and only use DebtNotes to issue and track debt/credit.  By this time the world banks and governments will realize they are the only ones left 'holding the bag' of fiat debt, and that they have effectively lost the global game of fiat debt 'hot potato' that they originally started.  
 
-The people who first will be incentivized to use DebtNote will be those living in 3rd world countries and those with the biggest poverty levels or those nearest poverty, and countries like the USA with the biggest debt levels.
+The people who first will be incentivized to use DebtNote will be those living in 3rd world countries and those with the biggest poverty levels or those nearest poverty, followed by countries like the USA with the biggest debt levels.
 
-The 'little guy' will be the first to actually need and want to use or own DebtNote, as they have the most to benefit from it's immediate usage.
+The 'little guys' will be the first to actually need and want to use or own DebtNote, as they have the most to benefit from it's immediate usage.
 
 However, as DebtNote continues to grow and eliminate global debt, and becomes a bigger incentive to use, more and more entities up the 'debt ladder' will begin to participate in the DebtNote economy.
 
-This momentum will cause an eventual tipping point called mass adoption (marketers call it market saturation) at which the usage of DebtNote feeds itself and causes more and more use. 
+This momentum will cause an eventual tipping point called mass adoption (similar to market saturation) at which the usage of DebtNote feeds itself and causes more and more use. 
 
-As DebtNotes are traded from debtor to creditor and then back to debtor again, they will eventually wiping out all the world's fiat debt completely, replacing all forms of credit and debt with the DebtNote system - a moment called 'full saturation' of DebtNote.
+As DebtNotes are traded from debtor to creditor and then back to debtor again, they will eventually wipe out all the world's fiat debt completely, replacing all forms of credit and debt with the DebtNote system - a moment called 'global adoption' of DebtNote.
 
 Once this mission of DebtNote is complete, the new credit and debt system will live on forever in a decentralized blockchain, never owned or controlled by any one person, and fully available to everyone.
 
